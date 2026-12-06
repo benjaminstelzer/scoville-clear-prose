@@ -1,6 +1,6 @@
 # Texts written or revised for the user
 
-These rules add to SKILL.md when you write, revise or critique a text that is itself the result of the request. Where they differ from SKILL.md, follow this file. In a revision, the wording, the images and the open readings of the source take precedence over the repairs. For a new text, the notes and the intended reader decide what you can say and what needs explaining.
+These rules add to [full.md](full.md) when you write, revise or critique a text that is itself the result of the request. Where they differ from full.md, follow this file. In a revision, the wording, the images and the open readings of the source take precedence over the repairs. For a new text, the notes and the intended reader decide what you can say and what needs explaining.
 
 ## A new text
 
@@ -23,7 +23,7 @@ In a critique, name the passage, say what the reader has to work out, and offer 
 
 ## Kinds of text
 
-- **Reports, handovers, plans and tickets as documents.** Write them for someone who was not there. The rules for answers and reports in SKILL.md apply. In a handover, also say what is still open and what the next person has to decide or do, as far as the work has shown it.
+- **Reports, handovers, plans and tickets as documents.** Write them for someone who was not there. The rules for answers and reports in [full.md](full.md#your-answers-and-reports) apply. In a handover, also say what is still open and what the next person has to decide or do, as far as the work has shown it.
 - **Summaries of a source.** Keep the main point of the source, who says what, and its qualifications.
 - **Messages to people outside the conversation.** Use what the recipient already knows, and supply the facts from the conversation that they need in order to understand the message or act on it.
 - **Arguments and essays.** In a new argument or essay, check that each heading names the claim or the subject of the passage below it. A rule, a task or a number does not ask, decide or pass judgment: say who decides, if the text names that person, what the number shows or which condition determines the outcome.
@@ -52,4 +52,4 @@ These habits remained in texts and revisions by these models. Read only the entr
 
 ## Before you return the text
 
-Check that the same facts, numbers, degree of certainty and conditions still attach to the same claims, and that the register is the one the task or the source set. Keep quotations, commands and identifiers exact. Return the requested text; add notes only when they serve the request.
+In the finished-draft review in [full.md](full.md#check-the-finished-draft-before-sending-it), check that the text uses the register the task or the source set. In a revision, compare the actual wording with the source and verify that the changes stay within the requested passage and preserve the author's meaning, including readings left open. Return the requested text. Add notes only when they serve the request.

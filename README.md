@@ -16,6 +16,13 @@ out of the effort of reading it.
 - It loads on its own for prose that a person will read, from a chat answer or
   a coding report to an email, an essay or a story. It stays out of answers of
   a few words and of code alone.
+- For a new story, review, explanatory blog post or short public post from a
+  brief, the model uses the short review after it drafts. It checks the finished
+  text against the brief and any sources, corrects what it can within the
+  request and reads the affected passages again before sending.
+- For other writing, including answers, correspondence, source summaries and
+  revisions, it reads the full guidance, with the same requirement to check and
+  correct the finished text before sending.
 - An answer or a report starts with the result and with any decision the model
   needs from you. Names and abbreviations that the model made up during the
   work get explained or replaced.
@@ -27,17 +34,19 @@ out of the effort of reading it.
 - In a revision it is told to change only the passages that cost effort, to
   keep facts, numbers, the degree of certainty, your terms and the images you
   chose on purpose, and to add nothing that your text does not state.
-- Claude Opus 5.5, Claude Fable 5.2 and the GPT-6 models each read a short
-  list of their own habits that remained under the general rules.
+- Under the full guidance, Claude Opus 5.5, Claude Fable 5.2 and the GPT-6
+  models each read a short list of their own habits that remained under the
+  general rules.
 - It is not meant to hide that a model wrote the text.
 
 ## What it costs
 
-In each session in which the model writes prose, it reads about 1,200 words of
-instructions and a list of 100 to 270 words for its model. Before the final
-report of a long session it reads the instructions again. When you ask for a
-text or a revision, it reads about 1,250 more words. The texts themselves can get
-a few words longer.
+For new stories, reviews, explanatory blog posts and short public posts, it
+reads the short entry point and the finished-draft review. For other tasks it
+uses the full writing guidance and the relevant model list. When the request
+includes a text to write, revise or critique under the full guidance, it also
+reads the reference for that work. A final report in a long session calls for
+another reading of the full guidance.
 
 ## How to use
 

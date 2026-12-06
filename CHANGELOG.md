@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-06 - A shorter review for new texts from a brief
+
+When you ask for a new story, review, explanatory blog post or short public post, the model uses the brief to write the first draft. It then reads the whole text as its intended reader, checks it against the brief and sources, and reads any corrected passages in context before sending it.
+
+Revisions, source summaries, critiques, arguments, instructions and the model's own answers still use the full guidance. The finished-text check applies in both cases.
+
 ## 2026-12-01 - The chat rules can go into your global instructions
 
 The README has a request that you can give your agent. It adds a short block with the rules for chat answers to `~/.claude/CLAUDE.md` in Claude Code or `~/.codex/AGENTS.md` in Codex. The host loads that file in every session, so the rules hold from the first reply, also when the model would not load the Skill on its own.

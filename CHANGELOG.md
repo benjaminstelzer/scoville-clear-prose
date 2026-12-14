@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-15 - What to keep in a revision
+
+The README shows why a single word can change the meaning of a sentence
+and how to keep the original degree of certainty.
+
 ## 2026-12-14 - Choosing the guidance for the active model
 
 Clear Prose now checks which model is answering each request before it

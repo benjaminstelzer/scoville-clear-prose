@@ -1,59 +1,49 @@
 # Scoville Clear Prose
 
-Current models write text that is correct and still makes you read a sentence
-twice. They drop "that" and other small words, stack three nouns where a short
-phrase would do, and write that a parser "chokes" or a check "forgets"
-something. Each of these saves a word or two, and the reader has to go back
-for it. Clear Prose tells Claude Opus 5.5, Claude Fable 5.2 and GPT-6 models to
-write German and English text that you follow on the first reading, and to
-leave alone what the text says and how it sounds.
+You get to the end of a sentence, go back to the beginning and read it
+again. The grammar is fine. Somewhere between the subject and the verb,
+the model has explained three other things.
 
-Scoville measures chili heat. Clear Prose keeps the heat in what you say and
-out of the effort of reading it.
+Clear Prose helps Claude Opus 5.5, Claude Fable 5.2 and GPT-6 models write
+German and English that you can follow on the first reading. When you
+ask for a revision, the facts and the voice should still be yours.
+
+Scoville measures chili heat. If you wrote a sharp reply, it should still
+be sharp after the edit.
 
 ## How it works
 
-- It loads on its own for prose that a person will read, from a chat answer or
-  a coding report to an email, an essay or a story. It stays out of answers of
-  a few words and of code alone.
-- It picks the example that fits the task and reads the German or English
-  section. The notes explain a choice the writer made, such as how to make
-  clear who needs to reply to an email. The model keeps your facts and voice.
-- For a new story, review, explanatory blog post or short public post from a
-  brief, the model uses the short review after it drafts. It checks the finished
-  text against the brief and any sources, corrects what it can within the
-  request and reads the affected passages again before sending.
-- For other writing, including magazine articles, answers, correspondence,
-  source summaries and revisions, it reads the full guidance. It must check and
-  correct the finished text before sending.
-- An answer or a report starts with the result and with any decision the model
-  needs from you. Names and abbreviations that the model made up during the
-  work get explained or replaced.
-- The model keeps "that", articles and linking words where a sentence could be
-  misread without them, spells out the relation in a row of nouns, and splits a
-  sentence that hangs detail after detail on its statement.
-- Where a thing got a verb that belongs to people, or an image stood in for a
-  plain statement, the model says the plain thing.
-- In a revision it is told to change only the passages that cost effort, to
-  keep facts, numbers, the degree of certainty, your terms and the images you
-  chose on purpose, and to add nothing that your text does not state.
-- Under the full guidance, Claude Opus 5.5, Claude Fable 5.2 and the GPT-6
-  models each read a short list of their own habits that remained under the
-  general rules.
-- It is not meant to hide that a model wrote the text.
+The agent uses Clear Prose for text people will read, from a quick
+explanation of a bug to a letter, an article or a story. A reply of a
+few words or code alone doesn't need it.
+
+- In an answer or a report, the agent starts with the result. If it needs
+  a decision from you, it tells you what you need to decide.
+- A small word can save you a second reading. Compare “I knew the answer
+  was wrong” with “I knew that the answer was wrong.”
+  The model also checks how far apart the subject and verb are and whether
+  a string of nouns hides the connection between them.
+- In a revision, the agent changes the passages that make you stop and
+  reread. It keeps your terms, figures, deliberate imagery and degree of
+  certainty. “May have caused the error” still has to mean “may.”
+- The model checks for habits specific to the way it writes. For instance,
+  if a report says a check “forgot” something, what exactly went unchecked?
+
+For a new story, review, explanatory blog post or short public post, the
+model checks its draft against your brief and sources. It uses the full
+writing guidance for other tasks, including revisions, summaries and
+magazine articles. When a writing example fits, it reads the section
+in your language.
+
+Clear Prose isn't intended to disguise who wrote a text.
 
 ## What it costs
 
-The Skill reads one example file per text when one of the 22 tasks fits.
-For an English summary of a single source, it also opens a short note that
-applies only to GPT-6.3 Astra.
-
-For new stories, reviews, explanatory blog posts and short public posts, it
-reads the entry point and the finished-draft review. For other tasks it
-uses the full writing guidance and the relevant model list. When the request
-includes a text to write, revise or critique under the full guidance, it also
-reads the reference for that work. A final report in a long session calls for
-another reading of the full guidance.
+The agent spends tokens on the writing guidance and on rereading the text.
+It can also read one matching example from 22 tasks. For an English
+summary of a single source, it opens an additional note for GPT-6.3 Astra.
+A revision can be a little longer than the original. Sometimes the
+missing word was the problem.
 
 ## How to use
 
@@ -87,10 +77,9 @@ that is. This Skill works on its own. The other Scoville Skills are in the
 
 ## Configuration
 
-The model reads the Skill once per session, and only when it decides that the
-Skill applies. If you want the rules for its chat answers to hold in every
-session from the first reply, and after a long session has been summarized,
-give your agent this request:
+Your agent may start a reply before it loads the Skill. If you want the
+chat rules to apply from the first answer and after the host summarizes
+a long conversation, ask the agent to add them to your global instructions.
 
 ```text
 Add the block below to my global agent instructions: in Claude Code to
@@ -116,29 +105,28 @@ your reasoning, your tool calls or the files you opened.
 
 ## Background
 
-The study "Why is AI-generated language so hard to understand?" by Clark,
-Martin and Mahowald ([arXiv 2610.29162](https://arxiv.org/abs/2610.29162))
-counts the habits that make the text of current models hard to read. The aim,
-Claudish to English, takes its name from gvzdv's plugin
-[claudish-to-english](https://github.com/gvzdv/claudish-to-english), which has a
-second model rewrite each answer. Clear Prose changes what the model writes in
-the first place.
+Clark, Martin and Mahowald counted several habits that can make English
+model output harder to read in [“Why is AI-generated language so hard to
+understand?”](https://arxiv.org/abs/2610.29162). The study looked at English.
+I also use the ideas in German. The phrase “Claudish to English” comes
+from gvzdv's [plugin](https://github.com/gvzdv/claudish-to-english), which
+uses a second model to rewrite each answer. I wanted to see how much the
+first model could improve its own draft.
 
-In a blind check of advice conversations with an earlier version of Clear
-Prose, the judging models Claude Opus 4.6,
-Claude Opus 5.5 and Claude Fable 5.2 counted the hard-to-read constructions per
-100 words: 0.40 without the Skill and 0.13 with it for Claude Opus 5.5, 0.53
-and 0.22 for Claude Fable 5.2, 0.17 and 0.09 for GPT-6.2 Sol, and 0.31 and 0.08
-for GPT-6.2 Astra.
+In a blind comparison of advice conversations using an earlier version, Claude Opus 4.6, Claude
+Opus 5.5 and Claude Fable 5.2 counted fewer of these constructions with
+Clear Prose for each of the four models tested. The development notes
+give the results for Claude Opus 5.5, Claude Fable 5.2, GPT-6.2 Sol and
+GPT-6.2 Astra. These counts don't tell us how much a reader understood.
 
-The [full instructions](https://github.com/benjaminstelzer/scoville-clear-prose/blob/main/scoville-clear-prose/SKILL.md) are what the agent reads. The
+Read the [instructions the agent follows](https://github.com/benjaminstelzer/scoville-clear-prose/blob/main/scoville-clear-prose/SKILL.md). The
 [development notes](https://github.com/benjaminstelzer/scoville-suite/blob/main/members/scoville-clear-prose/development/README.md)
 have the test tables and all sources, including the guides by Anthropic and
 OpenAI.
 
-The excerpts in the writing examples retain their Creative Commons licenses.
-The source and license appear with each excerpt. The MIT license below covers
-the rest of the Skill.
+Where a writing example includes a Creative Commons excerpt, the source
+and license appear with it. That license still applies to the excerpt.
+The MIT license below covers the rest of the Skill.
 
 ## License
 

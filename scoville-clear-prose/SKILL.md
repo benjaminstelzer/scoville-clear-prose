@@ -14,6 +14,16 @@ absent one.
 Do not use a Skill that needs explicit activation before it is activated, or
 one the user excluded.
 
+## Identify the active model first
+
+For every request, before choosing any route, reference or example, identify the model handling this request. Repeat this check if the model changes.
+
+1. Use the exact active model name or ID supplied by the system or host, including Claude Code.
+2. If you have only a family or no model, query the current session’s metadata where available. In the Codex app, read your own `CODEX_THREAD_ID` from the environment and call `read_thread` with that ID as `threadId` and `includeTurns: false`. Verify that `thread.id` matches and extract only `thread.model`. Keep session details private.
+3. If the exact model is still unavailable, use the user’s explicit identification of the current model, if given. Without an exact match, retain only the confirmed family, if known. Never guess a variant, use a parent thread or configured default, search logs or ask another model.
+
+Use this one result for every text and model decision on both routes, including in references. Apply shared guidance and any confirmed family guidance. A rule for a named variant requires an exact match.
+
 ## Choose the guidance for this text
 
 **English summary of a single source.** If any part of the request asks for one, always read [references/astra-6-3-en-summary.md](references/astra-6-3-en-summary.md) in addition to the full guidance, regardless of model.
@@ -39,14 +49,14 @@ What does the reader already know, and what would they want to know next? Try ph
 
 Facts that make one point can often share a sentence. Repeat a name, figure or unit where it helps the reader tell what applies to what. If the brief supplies a useful case, you can explain a rule as you show how it applies to that case.
 
-Use the exact model the host identifies. If the host gives only a family or no model, use the user’s explicit identification of the current model, if given. For each target language, consider only the matching cell. If the model is unknown or unlisted, skip the table and keep the shared suggestions above.
+For each target language, consider only the cell for the exact active model. Skip the table if no row matches.
 
 | Model | Deutsch | English |
 | --- | --- | --- |
-| GPT-6.2 Sol | Für einen Vergleich genügt oft ein Verb, das zu beiden Seiten passt. | If one person does two things in succession, the verbs can often share a subject. |
-| GPT-6.3 Astra | Ein vertrauter Begriff am Satzanfang kann den neuen Gedanken mit dem vorigen verbinden. | Picture who is writing to whom and why. How would this writer put the point to this reader? |
-| Claude Opus 5.5 | Oft hilft es, eine Bedingung dort zu nennen, wo sie für den Leser einen Unterschied macht. | A familiar turn of phrase can keep a personal note warm even when the subject is technical. |
-| Claude Fable 5.2 | Kennt der Empfänger den Anlass einer E-Mail schon, kann die Neuigkeit gleich nach der Anrede stehen. | In a reply, a brief reminder can fit into the update where the reader needs it. |
+| GPT-6.2 Sol (`gpt-6.2-sol`) | Für einen Vergleich genügt oft ein Verb, das zu beiden Seiten passt. | If one person does two things in succession, the verbs can often share a subject. |
+| GPT-6.3 Astra (`gpt-6.3-astra`) | Ein vertrauter Begriff am Satzanfang kann den neuen Gedanken mit dem vorigen verbinden. | Picture who is writing to whom and why. How would this writer put the point to this reader? |
+| Claude Opus 5.5 (`claude-opus-5-5`) | Oft hilft es, eine Bedingung dort zu nennen, wo sie für den Leser einen Unterschied macht. | A familiar turn of phrase can keep a personal note warm even when the subject is technical. |
+| Claude Fable 5.2 (`claude-fable-5-2`) | Kennt der Empfänger den Anlass einer E-Mail schon, kann die Neuigkeit gleich nach der Anrede stehen. | In a reply, a brief reminder can fit into the update where the reader needs it. |
 
 ## Drafting a new explanatory blog post or customer email from dense technical notes
 

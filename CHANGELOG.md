@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-14 - Choosing the guidance for the active model
+
+Clear Prose now checks which model is answering each request before it
+chooses the writing guidance. If the Codex app identifies only the model
+family, the agent looks up the model in the current thread’s metadata
+without requesting the conversation. If it still cannot identify the
+exact model, it skips the advice specific to that model.
+
 ## 2026-12-14 - Suggestions for the first draft
 
 When you ask for a new text, Clear Prose now considers what the reader

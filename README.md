@@ -16,12 +16,15 @@ out of the effort of reading it.
 - It loads on its own for prose that a person will read, from a chat answer or
   a coding report to an email, an essay or a story. It stays out of answers of
   a few words and of code alone.
+- It picks the example that fits the task and reads the German or English
+  section. The notes explain a choice the writer made, such as how to make
+  clear who needs to reply to an email. The model keeps your facts and voice.
 - For a new story, review, explanatory blog post or short public post from a
   brief, the model uses the short review after it drafts. It checks the finished
   text against the brief and any sources, corrects what it can within the
   request and reads the affected passages again before sending.
-- For other writing, including answers, correspondence, source summaries and
-  revisions, it reads the full guidance, with the same requirement to check and
+- For other writing, including magazine articles, answers, correspondence,
+  source summaries and revisions, it reads the full guidance. It must check and
   correct the finished text before sending.
 - An answer or a report starts with the result and with any decision the model
   needs from you. Names and abbreviations that the model made up during the
@@ -41,8 +44,12 @@ out of the effort of reading it.
 
 ## What it costs
 
+The Skill reads one example file per text when one of the 22 tasks fits.
+For an English summary of a single source, it also opens a short note that
+applies only to GPT-6.3 Astra.
+
 For new stories, reviews, explanatory blog posts and short public posts, it
-reads the short entry point and the finished-draft review. For other tasks it
+reads the entry point and the finished-draft review. For other tasks it
 uses the full writing guidance and the relevant model list. When the request
 includes a text to write, revise or critique under the full guidance, it also
 reads the reference for that work. A final report in a long session calls for
@@ -117,7 +124,8 @@ Claudish to English, takes its name from gvzdv's plugin
 second model rewrite each answer. Clear Prose changes what the model writes in
 the first place.
 
-In a blind check of advice conversations, the judging models Claude Opus 4.6,
+In a blind check of advice conversations with an earlier version of Clear
+Prose, the judging models Claude Opus 4.6,
 Claude Opus 5.5 and Claude Fable 5.2 counted the hard-to-read constructions per
 100 words: 0.40 without the Skill and 0.13 with it for Claude Opus 5.5, 0.53
 and 0.22 for Claude Fable 5.2, 0.17 and 0.09 for GPT-6.2 Sol, and 0.31 and 0.08
@@ -127,6 +135,10 @@ The [full instructions](https://github.com/benjaminstelzer/scoville-clear-prose/
 [development notes](https://github.com/benjaminstelzer/scoville-suite/blob/main/members/scoville-clear-prose/development/README.md)
 have the test tables and all sources, including the guides by Anthropic and
 OpenAI.
+
+The excerpts in the writing examples retain their Creative Commons licenses.
+The source and license appear with each excerpt. The MIT license below covers
+the rest of the Skill.
 
 ## License
 

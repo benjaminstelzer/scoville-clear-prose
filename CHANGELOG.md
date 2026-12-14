@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-12-14 - Writing examples in German and English
+
+Clear Prose now chooses from 22 writing tasks. For each task it reads a short
+note in the requested language. Most notes show a passage from a published
+text and explain one choice the writer made. Each excerpt links to its source
+and license.
+
+An explanatory article for a magazine gets the full writing guidance. A new
+explanatory blog post gets the shorter review. For a blog post based on dense
+technical notes, the model starts with what the reader needs to understand
+or do. Opus 5.5 also does this for customer emails. GPT-6.3 Astra has extra
+guidance on attribution in English summaries of a single source.
+
 ## 2026-12-06 - A shorter review for new texts from a brief
 
 When you ask for a new story, review, explanatory blog post or short public post, the model uses the brief to write the first draft. It then reads the whole text as its intended reader, checks it against the brief and sources, and reads any corrected passages in context before sending it.

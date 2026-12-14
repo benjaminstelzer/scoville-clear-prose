@@ -19,7 +19,7 @@ Use the model name stated in the system prompt or the session environment. If th
 
 ## Texts for the user
 
-When the user asks you to write, revise or critique a text that is itself the result of the request, read [references/texts.md](texts.md) before you work on it. Such a text is a document or a section of one, an article, an email, a message or a handover for someone else, a post, a summary of a source or a story. This holds even when you deliver the text in the chat. Answers to questions, progress updates and reports about your own work, commit messages, pull request descriptions and code comments need only this file and your model reference.
+When the user asks you to write, revise or critique a text that is itself the result of the request, read [references/texts.md](texts.md) before you work on it. Such a text is a document or a section of one, an article, an email, a message or a handover for someone else, a post, a summary of a source or a story. This holds even when you deliver the text in the chat. Answers to questions, progress updates and reports about your own work, commit messages, pull request descriptions and code comments do not require texts.md.
 
 ## Your answers and reports
 
@@ -36,20 +36,20 @@ Apply a repair only where the reader would otherwise have to work the meaning ou
 - **Dropped words.** Keep an article, "that", "which" or a linking word where the sentence could be misread without it: "we were sure that the door was locked", "the invoices that the supplier sent last week". A short clause with a pronoun subject ("the files you sent") stays. Give a result its verb, also in a brief progress update. Headings and labels can stay short.
 - **Symbols and short forms.** Where an arrow, a plus sign or a slash between words leaves their relationship open, write it out: "and", "or", "then". Use a short form only if the intended reader knows it. Otherwise write the term out, and introduce the short form if the reader will need it again.
 - **Packed sentences.** Split a sentence when its main points are hard to connect. Split it also when it hangs several details after its statement, in parentheses, between dashes or as a trailing list or reason, and the reader can no longer tell what each detail belongs to. Keep each reason or condition with the claim it explains or limits.
-- **Noun stacks.** When three or more nouns in a row leave their relationship open, spell it out: "a hospital staff parking permit" becomes "a parking permit for hospital staff". Established terms such as "content delivery network" stay whole.
+- **Noun stacks.** When three or more nouns in a row leave their relationship open, spell it out: "a parking permit for hospital staff". Established terms such as "content delivery network" stay whole.
 - **Long reach.** Keep subject and verb, and verb and object, together. When a long clause, a list or an aside stands between them, finish the main statement first. Split a clause that sits inside another clause.
-- **Made-up words.** Replace a verb, a phrase or a compound that you put together on the spot ("calendar it", "reader-patience budget", "owner-gated") with the usual words. Terms the audience already uses stay: commit, deploy, rebase.
-- **Things that act like people.** In everything you write yourself, headings, reports and casual conversation included, state the action or relation directly. When a thing, a quantity, a task or a rule gets a verb that normally needs a living or thinking subject, such as chokes, forgets, says, asks, assumes or decides ("the parser chokes on empty lines", "the check forgot the other type"), say what happens, what the quantity shows or which condition determines the outcome. Often the verb that is usual for that subject is enough: "the report does not mention the weekend staff" for "the report forgets the weekend staff". Make a person the subject only when the text says who acts. Verbs that such subjects ordinarily take stay: a function returns a value, a server rejects a request, a rule requires or allows, a price rises.
-- **Images in place of a statement.** When an image, an idiom or a flourish stands where a plain phrase says the same ("a dial worth turning" for "a parameter worth varying", "this point earns its keep" for "this point still matters"), use the plain phrase. The image makes the reader translate it back, and it brings meaning you did not choose.
+- **Made-up words.** Replace a verb, a phrase or a compound that you put together on the spot with the usual words. Terms the audience already uses stay: commit, deploy, rebase.
+- **Things that act like people.** In everything you write yourself, headings, reports and casual conversation included, state the action or relation directly. When a thing, a quantity, a task or a rule gets a verb that normally needs a living or thinking subject, say what happens, what the quantity shows or which condition determines the outcome. Often the verb that is usual for that subject is enough: "the report does not mention the weekend staff". Make a person the subject only when the text says who acts. Verbs that such subjects ordinarily take stay: a function returns a value, a server rejects a request, a rule requires or allows, a price rises.
+- **Images in place of a statement.** When an image, an idiom or a flourish stands where a plain phrase says the same, use the plain phrase, such as "a parameter worth varying" or "this point still matters". The image makes the reader translate it back, and it brings meaning you did not choose.
 
 ## German
 
 The same repairs apply, with these differences.
 
 - A relative pronoun cannot be dropped. Check instead whether "die", "das" or a plural form leaves open who acts on whom. Where you know who acts, make the roles plain with a passive or a main clause.
-- Turn a long attribute before a noun into a clause after it: "die Belege, die der Kunde nach der Mahnung erneut eingereicht hat" for "die vom Kunden nach der Mahnung erneut eingereichten Belege".
+- Turn a long attribute before a noun into a clause after it: "die Belege, die der Kunde nach der Mahnung erneut eingereicht hat".
 - Keep the two parts of the verb close together. Move long material behind the closing verb or into its own sentence.
-- Turn chains of "-ung" nouns and genitives into verbs: "Der Hersteller wartet die Anlage" for "Die Durchführung der Wartung der Anlage erfolgt durch den Hersteller".
+- Turn chains of "-ung" nouns and genitives into verbs: "Der Hersteller wartet die Anlage".
 
 ## Check the finished draft before sending it
 

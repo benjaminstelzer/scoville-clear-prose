@@ -31,11 +31,32 @@ Use [references/full.md](references/full.md) for all other writing, including an
 
 Choose for each text requested now. For a text using the short guidance, apply draft.md as this Skill's writing guidance, even if full.md or a model reference was read earlier in the chat. When one request includes distinct texts, choose the guidance for each.
 
+## Suggestions for drafting a new text
+
+On either route, draw on these suggestions where they fit the request and the writer’s voice.
+
+What does the reader already know, and what would they want to know next? Try phrasing a whole thought at a time in words that go naturally together in the requested language. Let the pauses and stresses you hear as one sentence follows another guide the rhythm.
+
+Facts that make one point can often share a sentence. Repeat a name, figure or unit where it helps the reader tell what applies to what. If the brief supplies a useful case, you can explain a rule as you show how it applies to that case.
+
+Use the exact model the host identifies. If the host gives only a family or no model, use the user’s explicit identification of the current model, if given. For each target language, consider only the matching cell. If the model is unknown or unlisted, skip the table and keep the shared suggestions above.
+
+| Model | Deutsch | English |
+| --- | --- | --- |
+| GPT-6.2 Sol | Für einen Vergleich genügt oft ein Verb, das zu beiden Seiten passt. | If one person does two things in succession, the verbs can often share a subject. |
+| GPT-6.3 Astra | Ein vertrauter Begriff am Satzanfang kann den neuen Gedanken mit dem vorigen verbinden. | Picture who is writing to whom and why. How would this writer put the point to this reader? |
+| Claude Opus 5.5 | Oft hilft es, eine Bedingung dort zu nennen, wo sie für den Leser einen Unterschied macht. | A familiar turn of phrase can keep a personal note warm even when the subject is technical. |
+| Claude Fable 5.2 | Kennt der Empfänger den Anlass einer E-Mail schon, kann die Neuigkeit gleich nach der Anrede stehen. | In a reply, a brief reminder can fit into the update where the reader needs it. |
+
 ## Drafting a new explanatory blog post or customer email from dense technical notes
 
 On either route, use this approach only for new texts drawn from dense technical notes for a non-specialist audience. It applies to explanatory blog posts for all models and to customer emails for Claude Opus 5.5 only. Aim for B1 in the requested language. Picture an adult who speaks everyday German or English.
 
 Start with what the reader needs to understand or do. As you draw each fact from the notes, put it into words you would naturally use to explain what happens and what it means for that person. Give the main point a simple sentence. Bring in each condition where it changes the outcome. Keep every distinction, figure and qualification precise. When readers need a technical term, introduce it alongside its everyday meaning. Let the sentences flow in the requested voice.
+
+## Results you calculate
+
+On either route, make clear what each result you calculate refers to and which unit applies. Keep the original unit if conversion would require guessing at missing information. During the draft review, recalculate from the source values and check that the result agrees with the figures and reference points in the text, including the endpoints of any interval. Show the calculation only when it serves the request.
 
 ## Examples for the current task
 

@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-14 - Suggestions for the first draft
+
+When you ask for a new text, Clear Prose now considers what the reader
+already knows and what they might ask next. If you supply a case, the
+writer can use it to explain how a rule works. GPT-6.2 Sol, GPT-6.3 Astra,
+Claude Opus 5.5 and Claude Fable 5.2 each get a separate suggestion for
+German and English. The writer can use it when it suits the text and voice.
+
+When the model calculates a result, it checks the numbers against your
+source and makes clear what the result refers to. If a conversion would
+require guessing, it keeps the original unit.
+
 ## 2026-12-14 - Writing examples in German and English
 
 Clear Prose now chooses from 22 writing tasks. For each task it reads a short

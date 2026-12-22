@@ -1,4 +1,4 @@
-## Claude Fable 5.2 only · New German explanatory blog posts from a brief
+## Confirmed Claude Fable 5.2 only (`claude-fable-5-2`) · New German explanatory blog posts from a brief
 
 For all other models, languages and tasks, skip to the finished-draft check. Apply these examples only to the German post in a multilingual request.
 

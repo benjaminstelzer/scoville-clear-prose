@@ -16,6 +16,7 @@ Change the passages that cost the reader effort and leave the rest, including th
 - **Made-up words.** Unpack a phrase or a compound that the author put together on the spot only into its own words and what the surrounding text states.
 - **Symbols and short forms.** Put into words the relationship the source gives. A slash that could mean "and" or "or" stays when the source does not say which. Write a short form out only when the source establishes its meaning.
 - **Splitting a sentence.** Keep the source of a statement attached to that statement, a cause attached to its result, and a condition attached to the claim it limits.
+- **Joining sentences.** If a break makes a thought hard to follow, try joining its parts where the author’s rhythm allows. Keep steps separate when the reader needs to take them one at a time. When joining or shortening sentences, preserve the exact condition under which an action is required, allowed or possible.
 - **What the source leaves open.** If the source leaves open who did something, what a phrase refers to or which of two readings is meant, keep it open. This holds for a German relative clause in which "die" or "das" allows both roles, and for a German compound with two possible readings: unpack only the relationships that the surrounding text makes clear and keep the ambiguous part together. Ask when the requested text depends on the answer.
 - **Relations of time and scope.** Keep the stated time relation. For simple sequence, "nach" can become "nachdem". Keep a restriction on a group intact. In "the invoices that are overdue", only overdue invoices are in scope.
 
@@ -32,9 +33,9 @@ In a critique, name the passage, say what the reader has to work out, and offer 
 
 ## Habits of particular models
 
-These habits remained in texts and revisions by these models. Read only the entry for your model.
+Select the entry using the family and optional writing tips rules in SKILL.md. Skip this section if none applies. Use each suggestion where the draft shows the problem.
 
-**Claude Opus 5.5**
+**Claude Opus 5.6**
 
 - **Long subjects.** In an essay, move qualifications after the main verb when they interrupt a long subject. “The idea is that every form needs two signatures, down to a change of address.”
 - **Degree of certainty.** In a revision keep the degree of certainty of the source. When it states an event as fact, report it as fact.

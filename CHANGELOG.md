@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026-12-22 - What has to stay when you shorten a sentence
+
+You can hear from someone without getting the go-ahead. If the reader
+has to wait for confirmation, the shorter sentence still needs to say so.
+
+Clear Prose now asks whether a listener can follow a German sentence
+all the way to the verb and where the emphasis falls in English. When
+you revise a longer text, you can ask for a second pass that keeps the
+original for comparison. The README also shows how to ask someone else
+to read a draft without telling them what you meant.
+
+The guidance for Claude Opus now covers 5.6. A later minor version can
+use earlier writing tips from the same model line when they fit the
+text. Procedures tied to an exact model still require that model.
+
 ## 2026-12-15 - What to keep in a revision
 
 The README shows why a single word can change the meaning of a sentence

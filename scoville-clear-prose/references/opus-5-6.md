@@ -1,6 +1,6 @@
-# Claude Opus 5.5
+# Claude Opus 5.6
 
-These habits remained in texts by Claude Opus 5.5 after the general repairs. Watch for them in everything you write.
+These patterns were observed in Opus 5.5 drafts. Use the advice only where the pattern occurs in your text.
 
 - **Rules and processes that act like people.** In arguments and explanations, give the condition or assumption behind a rule, policy, habit or process. “Under the guideline, the question is what the patient needs.” “The timetable is based on the assumption that nobody is ill.”
 - **Trade metaphors.** State the effort or consequence directly. “Building the new bridge closes roads in the town for two years.”

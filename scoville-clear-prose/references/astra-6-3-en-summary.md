@@ -1,6 +1,6 @@
 # GPT-6.3 Astra only · English summaries of a single source
 
-Apply this guidance only to the English summary and only if the active model identified in SKILL.md is GPT-6.3 Astra. Otherwise skip these examples and continue with the full guidance.
+Apply this guidance only to the English summary and only if the host or system confirms GPT-6.3 Astra (`gpt-6.3-astra`) as described in SKILL.md. Otherwise skip these examples and continue with the full guidance.
 
 Keep factual claims and judgments attributed to whoever made them. Never present them as your own findings or views.
 

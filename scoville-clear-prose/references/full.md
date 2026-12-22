@@ -8,14 +8,14 @@ Keep the facts, the argument, the person ("we", "you"), the level of formality a
 
 Read this file when the full guidance applies, and again before the final report or handover of a long session.
 
-Use the active model identified in SKILL.md. Read the matching reference once before your first response with that model using the full guidance.
+Use the active model identified in SKILL.md. For an exact match or confirmed GPT-6 family, read the matching reference once before your first response with that model using the full guidance. On a later minor version of Opus or Fable, consult the earlier reference only under the rule for optional writing tips in SKILL.md.
 
 | You are | Read |
 | --- | --- |
-| Claude Opus 5.5 | [references/opus-5-5.md](opus-5-5.md) |
+| Claude Opus 5.6 | [references/opus-5-6.md](opus-5-6.md) |
 | Claude Fable 5.2 | [references/fable-5-2.md](fable-5-2.md) |
 | Any GPT-6 model, including Astra or when only the family is known | [references/gpt-6-2-sol.md](gpt-6-2-sol.md) applies to the whole family. The observations come from GPT-6.2 Sol. |
-| Another or unknown model | No model-specific reference. |
+| No applicable match | No model-specific reference. |
 
 ## Texts for the user
 

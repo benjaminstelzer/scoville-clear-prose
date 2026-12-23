@@ -29,10 +29,20 @@ few words or code alone doesn't need it.
 - The model checks for habits specific to the way it writes. For instance,
   if a report says a check “forgot” something, what exactly went unchecked?
 
+For a new explanatory article or personal essay that runs to several
+paragraphs, the agent drafts from your brief. For German it reads a
+passage in the same genre first. For English it skips the example.
+
+The agent keeps the draft and measures sentence lengths locally. If
+the tool flags a passage, the agent tries another way to write it.
+It compares the figures for the passage and the whole text, then checks
+what changed against your brief. A repeated phrase can be deliberate.
+You can keep it even if the tool flags it.
+
 For a new story, review, explanatory blog post or short public post, the
 model checks its draft against your brief and sources. It uses the full
-writing guidance for other tasks, including revisions, summaries and
-magazine articles. When a writing example fits, it reads the section
+writing guidance for other tasks, including revisions and summaries.
+When a writing example fits, it reads the section
 in your language.
 
 Clear Prose isn't intended to disguise who wrote a text.
@@ -40,8 +50,11 @@ Clear Prose isn't intended to disguise who wrote a text.
 ## What it costs
 
 The agent spends tokens on the writing guidance and on rereading the text.
-It can also read one matching example from 22 tasks. For an English
-summary of a single source, it opens an additional note for GPT-6.3 Astra.
+Trying an alternative costs extra tokens. The local measurement itself
+doesn't call a model.
+For other writing tasks the agent can read a short example from
+22 categories. GPT-6.3 Astra also reads a separate note when summarizing
+a single source in English.
 A revision can be a little longer than the original. Sometimes the
 missing word was the problem.
 
@@ -87,7 +100,10 @@ still seems unclear, name the question that remains.
 
 ## Install
 
-Works in Codex and Claude Code. It needs no scripts, no network and no subagents.
+Works in Codex and Claude Code. Only the rhythm check needs Python 3.11 or
+later. It uses the standard library. If the writing session has no shell,
+the host can run the check locally and return the passage for revision.
+Clear Prose needs no network or subagents.
 
 Ask your agent host:
 
